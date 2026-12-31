@@ -11,6 +11,8 @@
         content="Assailant Fighters Academy, afacademy, football academy Sylhet, youth football training, advanced football programs, goalkeeper training, football coaching Sylhet, football development Bangladesh, professional football academy, soccer academy Sylhet, football tournaments Bangladesh">
 
     <link rel="icon" href="img/club logo.png">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" as="image" href="img/webBG.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
 
@@ -27,10 +29,7 @@
 </head>
 
 <body>
-    <div id="loader" class="div-loader">
-        <div class="loader"></div>
-    </div>
-    <div id="content" style="display:none;">
+    <div id="content">
 
         <!-- Google Tag Manager (noscript) -->
         <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MZC44H97" height="0" width="0"
@@ -86,7 +85,7 @@
 
                     <div class="player-preview-card">
                         <div class="player-img-box">
-                            <img src="img/tuhinur.jpg"
+                            <img src="img/tuhinur.jpg" loading="lazy" decoding="async"
                                 onerror="this.src='https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png'"
                                 alt="Md Tuhinur Rahman">
                         </div>
@@ -99,7 +98,7 @@
 
                     <div class="player-preview-card">
                         <div class="player-img-box">
-                            <img src="img/rahul.jpg"
+                            <img src="img/rahul.jpg" loading="lazy" decoding="async"
                                 onerror="this.src='https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png'"
                                 alt="Rahul Dash">
                         </div>
@@ -112,7 +111,7 @@
 
                     <div class="player-preview-card">
                         <div class="player-img-box">
-                            <img src="img/shahjan.jpg"
+                            <img src="img/shahjan.jpg" loading="lazy" decoding="async"
                                 onerror="this.src='https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png'"
                                 alt="Shahjan Ahmed">
                         </div>
@@ -125,7 +124,7 @@
 
                     <div class="player-preview-card">
                         <div class="player-img-box">
-                            <img src="img/mayruf.jpeg"
+                            <img src="img/mayruf.jpeg" loading="lazy" decoding="async"
                                 onerror="this.src='https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png'"
                                 alt="Mayruf Ahmed">
                         </div>
@@ -152,7 +151,7 @@
                 <div class="management-grid">
                     <div class="manager-card">
                         <div class="manager-img-box">
-                            <img src="img/gous.jpg"
+                            <img src="img/gous.jpg" loading="lazy" decoding="async"
                                 onerror="this.src='https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png'"
                                 alt="Shakirul Goush">
                         </div>
@@ -163,7 +162,7 @@
                     </div>
                     <div class="manager-card">
                         <div class="manager-img-box">
-                            <img src="img/imran.jpg"
+                            <img src="img/imran.jpg" loading="lazy" decoding="async"
                                 onerror="this.src='https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png'"
                                 alt="Imran Bin Ahad">
                         </div>
@@ -254,7 +253,7 @@
 
                     <div class="blog-card">
                         <div class="blog-img-box">
-                            <img src="/img/Assailant Fighters VS Ashraf FC.jpeg" alt="Match vs Husna Bad">
+                            <img src="/img/Assailant Fighters VS Ashraf FC.jpeg" loading="lazy" decoding="async" alt="Match vs Husna Bad">
                             <span class="blog-date">Sat, 20 Sep 25</span>
                         </div>
                         <div class="blog-content">
@@ -270,7 +269,7 @@
 
                     <div class="blog-card">
                         <div class="blog-img-box">
-                            <img src="/img/af-vs-hb.JPG" alt="Match vs Husna Bad">
+                            <img src="/img/af-vs-hb.JPG" loading="lazy" decoding="async" alt="Match vs Husna Bad">
                             <span class="blog-date">Wed, Nov 26</span>
                         </div>
                         <div class="blog-content">
@@ -285,7 +284,7 @@
 
                     <div class="blog-card">
                         <div class="blog-img-box">
-                            <img src="img/mayruf c.jpg" alt="Mayruf Ahmed Web Designer">
+                            <img src="img/mayruf c.jpg" loading="lazy" decoding="async" alt="Mayruf Ahmed Web Designer">
                             <span class="blog-date">New</span>
                         </div>
                         <div class="blog-content">
@@ -319,8 +318,8 @@
 
         <div id="footer"></div>
     </div>
-    <script src="js/script.js"></script>
-    <script src="/UI/headerFooter/openDirectory.js"></script>
+    <script src="js/script.js" defer></script>
+    <script src="/UI/headerFooter/openDirectory.js" defer></script>
 </body>
 
 </html>

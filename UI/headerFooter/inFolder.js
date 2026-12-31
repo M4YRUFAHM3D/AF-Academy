@@ -23,16 +23,35 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 });
 
-// Helper function to fetch HTML
+// Helper function to fetch HTML with sessionStorage cache for instant reloads
 function loadComponent(elementId, filePath, callback) {
+    const target = document.getElementById(elementId);
+    if (!target) return;
+
+    const cacheKey = 'af_comp_' + filePath;
+    let usedCache = false;
+    try {
+        const cached = sessionStorage.getItem(cacheKey);
+        if (cached) {
+            target.innerHTML = cached;
+            usedCache = true;
+            if (callback) callback();
+        }
+    } catch (e) {}
+
     fetch(filePath)
         .then(response => {
             if (!response.ok) throw new Error(`Failed to load ${filePath}`);
             return response.text();
         })
         .then(html => {
-            document.getElementById(elementId).innerHTML = html;
-            if (callback) callback();
+            try {
+                sessionStorage.setItem(cacheKey, html);
+            } catch (e) {}
+            if (!usedCache || target.innerHTML !== html) {
+                target.innerHTML = html;
+                if (callback) callback();
+            }
         })
         .catch(error => console.error('Error loading component:', error));
 }

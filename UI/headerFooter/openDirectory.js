@@ -12,16 +12,35 @@ document.addEventListener("DOMContentLoaded", () => {
     loadComponent("footer", "UI/headerFooter/footer.html");
 });
 
-// Helper function to fetch HTML
+// Helper function to fetch HTML with sessionStorage cache for instant reloads
 function loadComponent(elementId, filePath, callback) {
+    const target = document.getElementById(elementId);
+    if (!target) return;
+
+    const cacheKey = 'af_comp_' + filePath;
+    let usedCache = false;
+    try {
+        const cached = sessionStorage.getItem(cacheKey);
+        if (cached) {
+            target.innerHTML = cached;
+            usedCache = true;
+            if (callback) callback();
+        }
+    } catch (e) {}
+
     fetch(filePath)
         .then(response => {
             if (!response.ok) throw new Error(`Failed to load ${filePath}`);
             return response.text();
         })
         .then(html => {
-            document.getElementById(elementId).innerHTML = html;
-            if (callback) callback();
+            try {
+                sessionStorage.setItem(cacheKey, html);
+            } catch (e) {}
+            if (!usedCache || target.innerHTML !== html) {
+                target.innerHTML = html;
+                if (callback) callback();
+            }
         })
         .catch(error => console.error('Error loading component:', error));
 }
@@ -34,6 +53,8 @@ function initializeNavbar() {
     const navItems = document.querySelectorAll('.nav-links li');
 
     if (burger && navLinks) {
+        if (burger.dataset.bound) return;
+        burger.dataset.bound = '1';
         burger.addEventListener('click', () => {
             // Toggle Nav (Check your CSS: it should style .nav-links.active)
             navLinks.classList.toggle('active');

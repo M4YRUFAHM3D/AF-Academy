@@ -35,13 +35,22 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-// Loader Functionality
-window.addEventListener('load', function() {
+// Loader Functionality - reveal content as soon as DOM is ready
+function hideLoader() {
     const loader = document.getElementById('loader');
     const content = document.getElementById('content');
 
-    if(loader && content) {
+    if (loader) {
         loader.style.display = 'none';
+    }
+    if (content) {
         content.style.display = 'block';
     }
-});
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', hideLoader);
+} else {
+    hideLoader();
+}
+window.addEventListener('load', hideLoader);
