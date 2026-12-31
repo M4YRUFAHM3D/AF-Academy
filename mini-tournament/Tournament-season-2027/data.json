@@ -24,7 +24,7 @@
         },
         {
           "name": "Jahangir",
-          "photo": "../../img/.jpg",
+          "photo": "",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
@@ -38,14 +38,14 @@
         },
         {
           "name": "Mayruf",
-          "photo": "../../img/jjol.jpeg",
+          "photo": "../img/mayruf.jpeg",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "name": "Sofiq",
-          "photo": "../../img/ahdi.jpg",
+          "photo": "",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -53,20 +53,21 @@
         },
         {
           "name": "Mahbub",
-          "photo": "../../imgsumel.jpg",
+          "photo": "",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "name": "Tonmoy",
-          "photo": "../../img/.JPG",
+          "photo": "",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
         },
         {
-          "name": "Jahid Nur"
+          "name": "Jihad Nur",
+          "photo": "../img/Jihad.jpeg"
         }
       ]
     },
@@ -78,7 +79,7 @@
       "players": [
         {
           "name": "©Azizul",
-          "photo": "http.pixabay.com/photo/0005/00/05/00/07/blank-profile-picture-970460_0080.png",
+          "photo": "../img/Azizul-rw.jpeg",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
@@ -92,7 +93,7 @@
         },
         {
           "name": "Arnob",
-          "photo": ".././img/joy.jpg",
+          "photo": "../img/arnob.jpg",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -107,7 +108,7 @@
         },
         {
           "name": "Shahadat",
-          "photo": "../../mg/mayruf.jpeg",
+          "photo": "",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -115,7 +116,7 @@
         },
         {
           "name": "Rahul",
-          "photo": ".././img/sayedp.jpg",
+          "photo": "../img/rahul.jpg",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
@@ -129,7 +130,7 @@
         },
         {
           "name": "Imran",
-          "photo": ".././img/jubayer.jpeg",
+          "photo": "",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
@@ -147,18 +148,18 @@
       "players": [
         {
           "name": "Wahid",
-          "photo": ".././img/nurulp.jpg",
+          "photo": "",
           "goals": 0,
           "yellowCards": 0
         },
         {
           "name": "Suhag",
-          "photo": ".././img/sanar.jpg",
+          "photo": "../img/suhag-rw.png",
           "yellowCards": 0
         },
         {
           "name": "Jahed",
-          "photo": ".././img/kawsar.jpg",
+          "photo": "",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -166,28 +167,29 @@
         },
         {
           "name": "Santo",
-          "photo": "./../img/arnob.jpg"
+          "photo": ""
         },
         {
           "name": "Jabed",
-          "photo": ".././img/Shawn.jpeg",
+          "photo": "",
           "goals": 0,
           "assist": 0
         },
         {
-          "name": "Juned"
+          "name": "Juned",
+          "photo": "../img/juned.jpg"
         },
         {
-          "name": "Ohi",
-          "photo": "../img/Ohi.jpeg"
+          "name": "Oli",
+          "photo": ""
         },
         {
           "name": "Tuhinur",
-          "photo": "....//rifat.jpg"
+          "photo": "../img/tuhinur.jpg"
         },
         {
           "name": "Sahan",
-          "photo": ".././img/jubayer.jpg"
+          "photo": ""
         }
       ]
     },
@@ -199,28 +201,28 @@
       "players": [
         {
           "name": "©Hasan",
-          "photo": "../../imgshahjan.jpg"
+          "photo": ""
         },
         {
           "name": "Akash",
-          "photo": ".././img/rohide.jpg",
+          "photo": "",
           "assist": 0,
           "goals": 0
         },
         {
           "name": "Sadik",
-          "photo": "../../img/shan.jpg",
+          "photo": "../img/sadik.jpg",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0
         },
         {
           "name": "Shojib",
-          "photo": ".././img/tashrif.jpg"
+          "photo": ""
         },
         {
           "name": "Shakil",
-          "photo": "../../mg/rohim.jpg",
+          "photo": "",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -228,17 +230,18 @@
         },
         {
           "name": "Nasir",
-          "photo": "../../ig/tuhinur.jpg"
+          "photo": ""
         },
         {
           "name": "Sowmik",
-          "photo": "https://"
+          "photo": ""
         },
         {
           "name": "Sowrob"
         },
         {
-          "name": "Sazzad"
+          "name": "Sazzad",
+          "photo": "../img/sazzad-cb.png"
         }
       ]
     },
@@ -254,7 +257,7 @@
         },
         {
           "name": "Nahid",
-          "photo": "..//img/rohide.jpg",
+          "photo": "../img/nahid.jpg",
           "assist": 0,
           "goals": 0
         },
@@ -267,11 +270,11 @@
         },
         {
           "name": "Dipto",
-          "photo": "..//img/tashrif.jpg"
+          "photo": ""
         },
         {
           "name": "Munna",
-          "photo": ".././mg/rohim.jpg",
+          "photo": "",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -284,11 +287,11 @@
         },
         {
           "name": "Opu",
-          "photo": "./../ig/tuhinur.jpg"
+          "photo": ""
         },
         {
           "name": "Shuvo",
-          "photo": "https://"
+          "photo": ""
         },
         {
           "name": "Raiyan"
@@ -303,28 +306,28 @@
       "players": [
         {
           "name": "©Srijan",
-          "photo": "../..imgshahjan.jpg"
+          "photo": ""
         },
         {
           "name": "Imran",
-          "photo": ".././img/rohide.jpg",
+          "photo": "",
           "assist": 0,
           "goals": 0
         },
         {
           "name": "Ahbabul",
-          "photo": "../.img/shan.jpg",
+          "photo": "../img/Ahbabul.jpeg",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0
         },
         {
           "name": "Arif",
-          "photo": ".../img/tashrif.jpg"
+          "photo": ""
         },
         {
           "name": "Noor Alom",
-          "photo": "/img/Noor Alom.jpeg",
+          "photo": "../img/Noor Alom.jpeg",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -332,16 +335,16 @@
         },
         {
           "name": "Shahel",
-          "photo": "../..img/SHAHEL.jpeg",
+          "photo": "../img/SHAHEL.jpeg",
           "yellowCards": 0
         },
         {
           "name": "Shipu",
-          "photo": "../../ig/tuhinur.jpg"
+          "photo": ""
         },
         {
           "name": "Ohi",
-          "photo": "https://"
+          "photo": "../img/Ohi.jpeg"
         },
         {
           "name": "Joy",
@@ -383,217 +386,17 @@
   "schedule": [
     {
       "round": 0,
-      "date": "Jan 03, 2026",
-      "matches": [
-        {
-          "teamA": "Super King",
-          "teamB": "Golden Eagles",
-          "time": "4:00 PM",
-          "scoreA": 1,
-          "scoreB": 2,
-          "score": "0:0",
-          "goalByB": [
-            "⚽⚽ Rahul"
-          ],
-          "assistB": [
-            "👟 Joy"
-          ],
-          "goalByA": [
-            "⚽ ©Nurul"
-          ],
-          "yellowCardsA": [
-            "🟨 Sanar"
-          ],
-          "yellowCardsB": [
-            "🟨 Mayruf"
-          ]
-        },
-        {
-          "teamA": "Revolution",
-          "teamB": "D-Box",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0"
-        }
-      ]
-    },
-    {
-      "round": 0,
-      "date": "Jan 06, 2027",
+      "date": "Jan 03, 2027",
       "matches": [
         {
           "teamA": "D-Box",
-          "teamB": "Super King",
+          "teamB": "JINJIR FC",
           "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0"
-        },
-        {
-          "teamA": "Revolution",
-          "teamB": "Golden Eagles",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0",
-          "goalByA": [
-            "⚽ Mahid",
-            "⚽ Ahsan"
-          ],
-          "assistA": [
-            "👟 ©Alamin",
-            "👟 Mahdi"
-          ],
-          "yellowCardsA": [
-            "🟨 Mahid"
-          ]
-        }
-      ]
-    },
-    {
-      "round": 0,
-      "date": "Jan 07, 2027",
-      "matches": [
-        {
-          "teamA": "Super King",
-          "teamB": "Revolution",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0",
-          "goalByA": [
-            "⚽⚽ Kawser",
-            "⚽ Sawon"
-          ],
-          "goalsByB": [],
-          "assistA": [
-            "👟 Kawser",
-            "👟👟 Sawon"
-          ],
-          "assistByB": [],
+          "goalByA": [],
+          "goalByB": [],
+          "assistB": [],
           "yellowCardsA": [],
-          "yellowCardsB": [
-            "🟨 Al Amin"
-          ]
-        },
-        {
-          "teamA": "D-Box",
-          "teamB": "Golden Eagles",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0",
-          "yellowCardsA": [
-            "🟨 Rohim ",
-            "🟨 Suhan ",
-            "🟨 Mamun "
-          ],
-          "yellowCardsB": [
-            "🟨 Rahul ",
-            "🟨 Hujaifa ",
-            "🟨 Mayruf ",
-            "🟨 Joy "
-          ]
-        }
-      ]
-    },
-    {
-      "round": 4,
-      "date": "Jan 09, 2027",
-      "matches": [
-        {
-          "teamA": "Golden Eagles",
-          "teamB": "Super King",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0",
-          "goalByA": [
-            "⚽ Jubayer"
-          ],
-          "assistA": [
-            "👟 Mayruf"
-          ],
-          "goalByB": [
-            "⚽ Kawser"
-          ],
-          "assistB": [
-            "👟 Sawon"
-          ],
-          "yellowCardsA": [
-            "🟨 Sayid"
-          ]
-        },
-        {
-          "teamA": "D-Box",
-          "teamB": "Revolution",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0",
-          "goalByA": [
-            "⚽ Rohim"
-          ],
-          "assistA": [
-            "👟 Rohid"
-          ]
-        }
-      ]
-    },
-    {
-      "round": 5,
-      "date": "Jan 00, 2027",
-      "matches": [
-        {
-          "teamA": "Super King",
-          "teamB": "D-Box",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0",
-          "goalByB": [
-            "⚽ Rohid"
-          ],
-          "assistB": [
-            "👟 Rohim"
-          ]
-        },
-        {
-          "teamA": "Golden Eagles",
-          "teamB": "Revolution",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0",
-          "goalByA": [
-            "⚽ Rahul"
-          ]
-        }
-      ]
-    },
-    {
-      "round": 6,
-      "date": "Jan 00, 2027",
-      "matches": [
-        {
-          "teamA": "Revolution",
-          "teamB": "Super King",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0",
-          "goalByA": ["⚽ Mahid"],
-          "goalByB": ["⚽ Kawser", "⚽⚽ Sawon"],
-          "assistB": ["👟 Kawser"]
-        },
-        {
-          "teamA": "Golden Eagles",
-          "teamB": "D-Box",
-          "time": "4:00 PM",
-          "scoreA": 0,
-          "scoreB": 0,
-          "score": "0:0"
+          "yellowCardsB": []
         }
       ]
     }
@@ -623,7 +426,7 @@
       "W": 0,
       "D": 0,
       "L": 0,
-      "dif": "+0",
+      "dif": "0",
       "TG": "0:0"
     },
     {
