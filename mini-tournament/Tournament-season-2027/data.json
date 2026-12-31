@@ -8,7 +8,7 @@
       "players": [
         {
           "name": "©Sakib",
-          "photo": "../..img/al aminp.jpg",
+          "photo": "../img/sakib-rw.jpg",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -31,7 +31,7 @@
         },
         {
           "name": "Rohim",
-          "photo": "../../img/ahan.jpg",
+          "photo": "../img/rohim.jpg",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
@@ -85,7 +85,7 @@
         },
         {
           "name": "Sanar",
-          "photo": ".../img/rahul.jpg",
+          "photo": "../img/sanar.jpg",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
@@ -100,7 +100,7 @@
         },
         {
           "name": "Jubayer",
-          "photo": "../..//shuvo.jpg",
+          "photo": "../img/jubayer.jpeg",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
@@ -122,7 +122,7 @@
         },
         {
           "name": "Ahsan",
-          "photo": "../../img/ahsan.jpg",
+          "photo": "../img/ahsan.jpg",
           "goals": 0,
           "yellowCards": 0,
           "redCards": 0
@@ -142,7 +142,7 @@
     {
       "name": "CHEETAH FC",
       "color": "#0984e0",
-      "logo": "../Club Logo/CGEETA FC.jpeg",
+      "logo": "../img/CHEETAH FC.jpeg",
       "link": "#",
       "players": [
         {
@@ -247,7 +247,7 @@
       "players": [
         {
           "name": "©Kawser",
-          "photo": "../..imgshahjan.jpg"
+          "photo": "../img/kawsar.jpg"
         },
         {
           "name": "Nahid",
@@ -257,7 +257,7 @@
         },
         {
           "name": "Juned JR",
-          "photo": "../../mg/shan.jpg",
+          "photo": "../img/juned.jpg",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0
@@ -276,7 +276,7 @@
         },
         {
           "name": "Mamun",
-          "photo": "../.img/mamnlb.jpg",
+          "photo": "../img/mamun.jpg",
           "yellowCards": 0
         },
         {
@@ -321,7 +321,7 @@
         },
         {
           "name": "Noor Alom",
-          "photo": "../../mg/rohim.jpg",
+          "photo": "/img/Noor Alom.jpeg",
           "goals": 0,
           "assist": 0,
           "yellowCards": 0,
@@ -341,7 +341,8 @@
           "photo": "https://"
         },
         {
-          "name": "Joy"
+          "name": "Joy",
+          "photo": "../img/joy.jpg"
         }
       ]
     }
