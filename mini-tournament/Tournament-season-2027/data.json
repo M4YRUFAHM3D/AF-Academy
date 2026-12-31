@@ -142,7 +142,7 @@
     {
       "name": "CHEETAH FC",
       "color": "#0984e0",
-      "logo": "../../img/su kings.jpeg",
+      "logo": "../Club Logo/CGEETA FC.jpeg",
       "link": "#",
       "players": [
         {
@@ -303,7 +303,7 @@
           "photo": "../..imgshahjan.jpg"
         },
         {
-          "name": "Rahi",
+          "name": "Imran",
           "photo": ".././img/rohide.jpg",
           "assist": 0,
           "goals": 0
